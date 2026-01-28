@@ -23,21 +23,21 @@ Diagrams/
 
 ### Behavioral Diagrams
 
-| Diagram | Description |
-|---------|-------------|
-| **Use Case Diagram** | Defines system functionalities and actor interactions |
-| **Activity Diagram** | Models business process workflows and decision flows |
-| **Sequence Diagrams** | Shows object interactions over time for specific scenarios |
-| **Communication Diagram** | Illustrates object collaborations and message passing |
-| **State Diagrams** | Represents object lifecycle and state transitions |
+| Diagram                   | Description                                                |
+| ------------------------- | ---------------------------------------------------------- |
+| **Use Case Diagram**      | Defines system functionalities and actor interactions      |
+| **Activity Diagram**      | Models business process workflows and decision flows       |
+| **Sequence Diagrams**     | Shows object interactions over time for specific scenarios |
+| **Communication Diagram** | Illustrates object collaborations and message passing      |
+| **State Diagrams**        | Represents object lifecycle and state transitions          |
 
 ### Structural Diagrams
 
-| Diagram | Description |
-|---------|-------------|
-| **Class Diagram** | Defines system classes, attributes, methods, and relationships |
-| **Component Diagram** | Shows system component architecture and dependencies |
-| **Deployment Diagram** | Models physical deployment of software artifacts |
+| Diagram                |Description                                                    |
+| ---------------------- |-------------------------------------------------------------- |
+| **Class Diagram**      | Defines system classes, attributes, methods, and relationships |
+| **Component Diagram**  | Shows system component architecture and dependencies           |
+| **Deployment Diagram** | Models physical deployment of software artifacts               |
 
 ## 🎯 Covered Scenarios
 
@@ -58,7 +58,3 @@ Diagrams/
 ## 📝 License
 
 This project is for educational purposes.
-
----
-
-*Created as part of UML coursework at SupMTI*
